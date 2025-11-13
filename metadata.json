@@ -1,0 +1,5 @@
+{
+  "name": "Audio Visualizer Video Generator",
+  "description": "An application to convert audio files into dynamic videos. Upload your audio, choose a visualizer style, add a custom logo, and export a high-quality video with stunning audio-reactive visuals.",
+  "requestFramePermissions": []
+}
